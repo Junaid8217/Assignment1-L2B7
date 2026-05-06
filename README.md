@@ -10,6 +10,8 @@ This repository contains solutions to TypeScript programming problems along with
 ├── solutions.ts
 ├── blog-1.md
 ├── blog-2.md
+├── blog-3.md
+├── blog-4.md
 └── README.md
 ```
 
